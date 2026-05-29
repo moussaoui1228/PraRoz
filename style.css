@@ -29,7 +29,7 @@
 
 
 .logo {
-    color: white;
+    color:rgb(21, 117, 2) ;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 48px;
 }
@@ -55,8 +55,9 @@ ul li a {
 }
 
 ul li a:hover {
-    color: rgb(21, 117, 2);
+    color: rgb(35, 209, 0);
 }
+
 
 .search {
     display : flex ;
@@ -66,23 +67,171 @@ ul li a:hover {
 
 .srch {
     height: 40px;
-    border: rgb(255, 255, 255) solid 0.5px;
+    border: rgb(21, 117, 2) solid 0.5px;
     border-right: none;
     width: 100% ; /*take the rest of the space */
     max-width: 350px ;/*but not larger then 200px*/
     color: rgb(248, 241, 241);
     background: rgba(0, 0, 0, 0.432);
-    border-radius: 10px 0px 0px 10px;
+    border-radius: 8px 0px 0px 8px;
 }
 
-button {
+.button {
     height: 40px;
-    width: 50px;
-    border: rgb(255, 255, 255) solid 0.5px;
-    border-radius: 0px 10px 10px 0px;
+    width: 70px;
+    border: rgb(21, 117, 2) solid 0.5px;
+    border-radius: 0px 8px 8px 0px;
     border-left: none;
+    color :rgb(255, 255, 255) ;
+    font-weight: bold;
+    background-color:rgb(21, 117, 2) ;
+    cursor: pointer; /* a hand cursor appears when the mouse is over the button */
 }
 
+.button:hover{
+    background-color: rgb(35, 168, 8) ;
+}
+
+.content{
+    margin-top : 160px ; /*space from the top */
+    margin-left: 50px;
+}
+
+.content .join {
+    height: 40px;
+    width: 90px;
+    border: rgb(21, 117, 2) solid 0.5px;
+    color :rgb(255, 255, 255) ;
+    font-weight: bold;
+    background-color:rgb(21, 117, 2) ;
+    border-radius: 8px;
+    cursor: pointer; /* a hand cursor appears when the mouse is over the button */
+    margin-left: 20px;
+}
+.join:hover{
+
+    background-color: rgb(35, 168, 8) ;
+}
+span {
+    color :rgb(21, 117, 2)
+}
+
+h1 {
+    font-family: 'Times New Roman';
+    font-size: 50px;
+    letter-spacing: 1px;
+    position: relative;
+    padding : 20px ;
+}
+
+.content .par {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 28px ; 
+    padding-left: 15px;
+
+}
+
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap : 10px;
+    margin-top: 180px;
+    margin-right: 90px;
+    background : linear-gradient(90deg , rgba(0, 0, 0, 0.308) , rgba(1, 0, 7, 0.781));
+    padding : 30px ;
+    height: 350px;
+    color : white ;
+    border-radius: 15px;
+}
+
+input {
+    height: 32px;
+    width: 230px;
+    border-top: 0px;
+    border-left: 0px ;
+    border-right: 0px ;
+    background: transparent;
+    border-bottom :rgb(32, 175, 0) solid 0.25px ;
+    color :white ;
+}
+
+h2 {
+    font-size: 30px ;
+    font-family: 'Times New Roman';
+    text-align: center;
+}
+
+.login-btn {
+    height: 40px;
+    width: 230px;
+    border-radius: 10px;
+    margin-top: 10px;
+    background:rgba(44, 253, 2, 0.5) ;
+    border: none;
+    color :white ;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.login-btn:hover{
+    background-color: rgb(35, 168, 8) ;
+}
+
+.link {
+    padding-top : 10px ;
+    text-align: center;
+}
+
+.link a {
+    text-decoration: none;
+    color: rgb(21, 117, 2);
+    text-align: center;
+}
+
+.link a:hover {
+    color:rgb(32, 175, 0) ;
+}
+
+::placeholder {
+    color: rgba(255, 255, 255, 0.582);
+}
+
+input:focus {
+    outline : none
+}
+
+.login-with {
+    text-align: center;
+    font-family: 'Times New Roman', Times, 
+    serif;
+    padding-top: 5px;
+}
+
+.social-media {
+    display: flex ;
+    justify-content: space-around;
+    align-items:center;/* this center them verticaly and make them eavenly distributed*/
+}
+.social-media a {
+    font-size: 28px;
+    color :rgb(21, 117, 2) ;
+    text-decoration: none;
+    cursor:pointer;
+    transition: 0.4s ease;
+}
+
+.social-media a:hover {
+    color:rgb(40, 202, 4) ;
+}
 /*Even if all your individual components (logo, menu, search) are flexible, there comes a point (like on a mobile phone with a screen width of $400\text{px}$) where there simply isn't enough physical room to fit all three elements side-by-side.
 
 In CSS, we solve this using Media Queries. A Media Query tells the browser: "If the screen is smaller than X pixels, change the styles to make them fit."*/
@@ -93,6 +242,10 @@ In CSS, we solve this using Media Queries. A Media Query tells the browser: "If 
         flex-direction: column ;/*Stack Logo, Menu, and Search vertically*/
         gap : 15px ;/*Add spacing between the stacked elements*/
         padding : 20px 0 px ;/*Add top/bottom padding for better looks*/
+    }
+    .center {
+        flex-direction: column ;
+        gap : 20px ;
     }
 
     ul {
