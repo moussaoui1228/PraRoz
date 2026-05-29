@@ -1,0 +1,85 @@
+* {
+    margin : 0 ;
+    padding :0 ;
+}
+
+.main {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 50%,rgba(0, 0, 0, 0.5) 50%) , url(img/Desktop\ wallpaper\ -\ Serene\ mountain\ road.jpg) ;
+    /*new think here write it later the gradiant  over the photo position .... */
+    background-size: cover;
+    background-position: center;
+    width : 100% ;
+    height: 100vh;
+}
+
+.icon {
+    height: 80px ;
+    /*new thing here float */
+    float: left;
+}
+
+.navbare {
+    border : red solid 2px ;
+    height: 1200px;
+}
+
+.logo {
+     border : rgb(0, 255, 55) solid 2px ;
+    color : white ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.menu {
+    border : rgb(0, 255, 55) solid 2px ;
+    margin-left: 240px;
+    margin-top: 40px;
+    padding: 20px ;
+    width: 740px;
+}
+
+ul {
+    display: flex ;
+    justify-content: space-around ;
+    list-style: none ;
+
+}
+
+ul li a {
+    text-decoration: none ;
+    color : rgb(32, 30, 30) ;
+    font-family: arial ;
+    font-size : 20px ;
+    font-weight: bold ;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a:hover {
+        color : rgb(250, 250, 250) ;
+}
+
+.search {
+    border : red solid 2px ;
+    float :right ;
+    padding: 0;
+    margin-top : -45px ;
+    height: 50px ;
+}
+
+.srch {
+    border : red solid 2px ;
+    height: 30px;
+    width : 280px ;
+    color : rgb(0, 0, 0) ;
+    background: rgba(0, 0, 0, 0.432)  ;
+    border-radius: 25px ;
+}
+
+
+
+
+
+
+
